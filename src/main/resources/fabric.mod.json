@@ -3,13 +3,13 @@
 	"id": "relicsreborn",
 	"version": "${version}",
 	"name": "RelicsReborn",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "A server-focused Fabric mod featuring relic progression, ownership, and multiplayer mechanics.",
 	"authors": [
-		"Me!"
+		"STHS24"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/STHS24/RelicsReborn-Fabric",
+		"sources": "https://github.com/STHS24/RelicsReborn-Fabric"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/relicsreborn/icon.png",
@@ -19,9 +19,7 @@
 			"io.github.sths24.relicsreborn.RelicsReborn"
 		]
 	},
-	"mixins": [
-		"relicsreborn.mixins.json"
-	],
+	"mixins": [],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4.1",
