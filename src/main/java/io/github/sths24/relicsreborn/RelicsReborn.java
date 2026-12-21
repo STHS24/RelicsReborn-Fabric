@@ -1,5 +1,7 @@
 package io.github.sths24.relicsreborn;
 
+import io.github.sths24.relicsreborn.command.RelicCommands;
+
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
@@ -24,6 +26,7 @@ public class RelicsReborn implements ModInitializer {
 		String message = "Initializing RelicsReborn...";
 		
 		LOGGER.info(message);
+		RelicCommands.register();
 	}
 
 	public static Identifier id(String path) {
