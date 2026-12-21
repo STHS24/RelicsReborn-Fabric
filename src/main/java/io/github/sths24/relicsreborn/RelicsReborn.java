@@ -24,7 +24,7 @@ public class RelicsReborn implements ModInitializer {
 		// Proceed with mild caution.
 
 		String message = "Initializing RelicsReborn...";
-		
+
 		LOGGER.info(message);
 		RelicCommands.register();
 	}
